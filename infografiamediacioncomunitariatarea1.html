@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografía: Los Pilares de la Mediación</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #F8F9FA;
+        }
+        .icon-symbol {
+            font-size: 4rem;
+            line-height: 1;
+            color: #EF8354;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 250px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 250px;
+            max-height: 250px;
+        }
+    </style>
+</head>
+<body class="text-[#4A4A4A]">
+
+    <!-- 
+    Plan de la Infografía:
+    Narrativa: Presentar los 8 principios de la mediación como pilares fundamentales para la resolución pacífica de conflictos, utilizando un formato de página única, visual y fácil de digerir.
+    Estructura: Un encabezado llamativo, seguido de una cuadrícula adaptable (grid) que muestra cada uno de los 8 principios en tarjetas individuales con estilo Material Design. La página concluye con un pie de página que resume la filosofía de la mediación.
+    Paleta de Colores: Se ha seleccionado la paleta "Energetic & Playful" (#00A6A6, #75B9BE, #F0C987, #EF8354, #4A4A4A) para un aspecto vibrante y profesional.
+    Visualizaciones: Se utiliza una combinación de iconos Unicode estilizados para representar conceptos abstractos de forma clara y un gráfico de Donut de Chart.js para ilustrar el principio de Igualdad, cumpliendo con todos los requisitos técnicos.
+    -->
+
+    <!-- 
+    Selección de Visualizaciones:
+    1. Voluntariedad -> Objetivo: Informar -> Visualización: Icono Unicode (✋) -> Justificación: Símbolo universalmente reconocido de participación. Implementación: HTML/CSS. CONFIRMADO: NO SVG.
+    2. Confidencialidad -> Objetivo: Informar -> Visualización: Icono Unicode (🔒) -> Justificación: Representación clara de seguridad y privacidad. Implementación: HTML/CSS. CONFIRMADO: NO SVG.
+    3. Imparcialidad -> Objetivo: Informar -> Visualización: Icono Unicode (⚖️) -> Justificación: Símbolo clásico de equilibrio y justicia. Implementación: HTML/CSS. CONFIRMADO: NO SVG.
+    4. Igualdad -> Objetivo: Comparar -> Visualización: Gráfico de Donut -> Justificación: Muestra visualmente un equilibrio perfecto 50/50 entre las partes. Librería: Chart.js en Canvas. CONFIRMADO: NO SVG.
+    5. Protagonismo -> Objetivo: Informar -> Visualización: Icono Unicode (💡) -> Justificación: Simboliza las ideas y la autoría de las soluciones por parte de los implicados. Implementación: HTML/CSS. CONFIRMADO: NO SVG.
+    6. Responsabilidad -> Objetivo: Organizar -> Visualización: Diagrama simple -> Justificación: Estructura HTML que representa el camino de las partes hacia una solución común. Implementación: HTML/CSS. CONFIRMADO: NO SVG, NO MERMAID JS.
+    7. Autodeterminación -> Objetivo: Informar -> Visualización: Icono Unicode (☸️) -> Justificación: Símbolo de control, dirección y toma de decisiones propias. Implementación: HTML/CSS. CONFIRMADO: NO SVG.
+    8. Respeto -> Objetivo: Informar -> Visualización: Icono Unicode (💬) -> Justificación: Representa el diálogo constructivo y la comunicación. Implementación: HTML/CSS. CONFIRMADO: NO SVG.
+    -->
+    
+    <!-- CONFIRMACIÓN: NO SE UTILIZÓ MERMAID JS NI SVG EN LA GENERACIÓN DE ESTE ARCHIVO. -->
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <p class="text-sm text-gray-500 mb-4">Mediación comunitaria Tarea 1 online</p>
+            <h1 class="text-4xl md:text-5xl font-bold text-[#00A6A6] mb-2">Los Pilares de la Mediación</h1>
+            <p class="text-lg md:text-xl text-gray-600">¿Cómo funciona el proceso para resolver conflictos de forma pacífica?</p>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <article class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+                <div class="icon-symbol mb-4">✋</div>
+                <h2 class="text-2xl font-semibold text-[#00A6A6] mb-2">Voluntariedad</h2>
+                <p class="text-base">Nadie está obligado. Las personas acuden a la mediación porque quieren, y pueden marcharse en cualquier momento si sienten que no les ayuda.</p>
+            </article>
+
+            <article class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+                <div class="icon-symbol mb-4">🔒</div>
+                <h2 class="text-2xl font-semibold text-[#00A6A6] mb-2">Confidencialidad</h2>
+                <p class="text-base">Lo que se dice en mediación, se queda en mediación. Toda la información es secreta y no puede usarse fuera, creando un espacio de total confianza.</p>
+            </article>
+
+            <article class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+                <div class="icon-symbol mb-4">⚖️</div>
+                <h2 class="text-2xl font-semibold text-[#00A6A6] mb-2">Imparcialidad</h2>
+                <p class="text-base">La persona mediadora es neutral. No se pone de parte de nadie. Su único rol es ayudar a que la comunicación fluya de forma equilibrada.</p>
+            </article>
+
+            <article class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+                <h2 class="text-2xl font-semibold text-[#00A6A6] mb-2">Igualdad</h2>
+                <div class="chart-container my-4">
+                    <canvas id="equalityChart"></canvas>
+                </div>
+                <p class="text-base">Ambas partes tienen el mismo poder y oportunidades para hablar y ser escuchadas, buscando un equilibrio para que nadie se sienta en desventaja.</p>
+            </article>
+
+            <article class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+                <div class="icon-symbol mb-4">💡</div>
+                <h2 class="text-2xl font-semibold text-[#00A6A6] mb-2">Protagonismo</h2>
+                <p class="text-base">Las soluciones las crean las propias personas implicadas. Ellas son las expertas en su problema y, por tanto, las dueñas de las soluciones.</p>
+            </article>
+
+            <article class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+                 <div class="w-full flex justify-center items-center h-16 mb-4">
+                    <div class="flex items-center space-x-1">
+                        <div class="text-sm font-semibold bg-[#75B9BE] text-white py-1 px-2 rounded-full">Parte A</div>
+                        <div class="font-bold text-xl text-[#EF8354]">&rarr;</div>
+                        <div class="text-sm font-semibold bg-[#F0C987] text-[#4A4A4A] py-1 px-2 rounded-lg">Acuerdo</div>
+                        <div class="font-bold text-xl text-[#EF8354]">&larr;</div>
+                        <div class="text-sm font-semibold bg-[#75B9BE] text-white py-1 px-2 rounded-full">Parte B</div>
+                    </div>
+                </div>
+                <h2 class="text-2xl font-semibold text-[#00A6A6] mb-2">Responsabilidad</h2>
+                <p class="text-base">Las partes asumen la gestión de su propio conflicto y tienen el poder total para tomar las decisiones finales. Los acuerdos son suyos y de nadie más.</p>
+            </article>
+            
+            <article class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+                <div class="icon-symbol mb-4">☸️</div>
+                <h2 class="text-2xl font-semibold text-[#00A6A6] mb-2">Autodeterminación</h2>
+                <p class="text-base">Las partes tienen el poder y la libertad de tomar sus propias decisiones sobre el acuerdo final, sin imposiciones externas.</p>
+            </article>
+
+            <article class="bg-white rounded-lg shadow-lg p-6 flex flex-col items-center text-center transform hover:scale-105 transition-transform duration-300">
+                <div class="icon-symbol mb-4">💬</div>
+                <h2 class="text-2xl font-semibold text-[#00A6A6] mb-2">Respeto</h2>
+                <p class="text-base">Es la regla de oro. Implica escucharse, usar un lenguaje adecuado y tratar a la otra persona con consideración, aunque no se esté de acuerdo.</p>
+            </article>
+
+        </main>
+
+        <footer class="text-center mt-12 border-t-2 border-[#00A6A6] pt-6">
+            <p class="text-xl font-semibold text-gray-700 mb-4">La mediación no busca culpables, ¡busca <span class="text-[#EF8354]">soluciones construidas entre todos</span>!</p>
+            <p class="text-sm text-gray-500">Trabajo realizado por Miglena Efremova Tsekova</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const ctx = document.getElementById('equalityChart').getContext('2d');
+        const equalityChart = new Chart(ctx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Parte A', 'Parte B'],
+                datasets: [{
+                    label: 'Igualdad de Condiciones',
+                    data: [50, 50],
+                    backgroundColor: [
+                        '#75B9BE',
+                        '#F0C987'
+                    ],
+                    borderColor: [
+                        '#FFFFFF'
+                    ],
+                    borderWidth: 4,
+                    hoverOffset: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '70%',
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            font: {
+                                size: 14,
+                                family: 'Poppins'
+                            },
+                            color: '#4A4A4A'
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                  return label.join(' ');
+                                } else {
+                                  return label;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
